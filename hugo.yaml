@@ -1,4 +1,4 @@
-baseURL: "https://example.org/"
+baseURL: "https://maestroblog.pp.ua/"
 languageCode: "ru"
 defaultContentLanguage: "ru"
 title: "Заметки на полях"
@@ -29,7 +29,7 @@ params:
   env: "production"
   title: "Заметки на полях"
   description: "Про код, книги и дороги"
-  author: "Автор"
+  author: "Serhii Hradil"
   defaultTheme: "auto"
   ShowReadingTime: true
   ShowShareButtons: false
@@ -49,9 +49,7 @@ params:
 
   socialIcons:
     - name: "github"
-      url: "https://github.com/"
-    - name: "telegram"
-      url: "https://t.me/"
+      url: "https://github.com/HradilSerhii"
     - name: "rss"
       url: "index.xml"
 
